@@ -1,0 +1,50 @@
+Statistics is the science of collecting, organizing, analyzing, interpreting, and presenting data to understand something and make better decisions.
+
+Ex- Suppose you are a teacher and you have 10 students
+marks = [45, 67, 89, 34, 56, 78, 90, 23, 65, 83]
+
+Now you want to answer some questions:
+1. What is the average mark?
+2. Who scored the highest?
+3. Who scored the lowest?
+4. How many students passed?
+5. Are most students scoring between 50 and 80?
+6. Is the class performing well?
+
+######################################################
+1. Data collection
+  - Collect students marks
+2. Data Organization
+  - Arrange marks in tables
+3. Data Analysis
+  - Calculate mean,median,variance etc.
+4. Interpretation
+  - understand what the result tell us
+
+#######################################################
+** Types of Statistics
+1. Descriptive Statistics
+-------------------------
+Descriptive statistics describes and summarizes the data you already have.
+
+Example: You have marks of 100 students. You calculate their average, highest marks, lowest marks, and standard deviation.
+
+It tells you what happened in your dataset.
+--------------------------------------------------------------
+
+2. Inferential Statistics
+-------------------------
+Inferential statistics uses a sample of data to make conclusions or predictions about a larger population.
+
+Example:
+
+A university has 10,000 students. You cannot interview everyone, so you select 500 students and analyze their feedback.
+Based on those 500 students, you estimate the overall satisfaction of all 10,000 students.
+It tells you what might be true about a larger population.
+
+Difference:
+Descriptive	            Inferential
+Summarizes data	        Draws conclusions
+Uses observed data	    Uses samples to estimate population
+Mean, median, mode	    Hypothesis testing, confidence intervals
+What happened?	        What can we conclude?
